@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1520" viewBox="0 0 1600 1520">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#67788c"/></marker></defs>
+<rect width="1600" height="1520" fill="#f7f9fb"/>
+<text x="40" y="58" font-family="Ubuntu Sans, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5" fill="#7a8ca0">C4 · LEVEL 3 — COMPONENT</text>
+<text x="40" y="98" font-family="Ubuntu Sans, sans-serif" font-size="34" font-weight="700" fill="#16222f">RAG over markdown notes — components and real relations</text>
+<text x="40" y="126" font-family="Ubuntu Sans, sans-serif" font-size="16" fill="#5d7186">Every component is a Python module in the repository; every arrow is an import or call that exists in the code.</text>
+<circle cx="172.5" cy="180" r="21" fill="#08427b" stroke="#052e56" stroke-width="1.5"/>
+<rect x="55" y="200" width="235" height="108" rx="4" fill="#08427b" stroke="#052e56" stroke-width="1.5"/>
+<text x="172.5" y="230" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">User</text>
+<text x="172.5" y="252" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[Person]</text>
+<text x="172.5" y="273" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">Asks questions about the notes and</text>
+<text x="172.5" y="290" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">runs ingestion.</text>
+<rect x="345" y="200" width="300" height="108" rx="4" fill="#999999" stroke="#6b6b6b" stroke-width="1.5"/>
+<text x="495.0" y="230" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">Claude Code / Desktop</text>
+<text x="495.0" y="252" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[External system: MCP client]</text>
+<text x="495.0" y="273" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">Already an LLM: calls the tool and</text>
+<text x="495.0" y="290" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">synthesizes the answer.</text>
+<rect x="30" y="352" width="1285" height="730" rx="8" fill="none" stroke="#5d7186" stroke-width="1.6" stroke-dasharray="9 7"/>
+<text x="1299" y="378" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="17" font-weight="700" fill="#41556a">rag-pgvector-mcp</text>
+<text x="1299" y="398" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#5d7186">[Container: Python 3.12 · single process]</text>
+<rect x="55" y="400" width="220" height="132" rx="4" fill="#85bbf0" stroke="#5d99c6" stroke-width="1.5"/>
+<text x="165.0" y="430" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#0b2e4f">ingest.py</text>
+<text x="165.0" y="452" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".8">[Component]</text>
+<text x="165.0" y="473" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">find_notes() · chunk() — sliding</text>
+<text x="165.0" y="490" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">window; rebuilds the table with</text>
+<text x="165.0" y="507" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">TRUNCATE + INSERT.</text>
+<rect x="300" y="400" width="220" height="132" rx="4" fill="#438dd5" stroke="#2e6295" stroke-width="1.5"/>
+<text x="410.0" y="430" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">mcp_server.py</text>
+<text x="410.0" y="452" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[Component: MCP stdio]</text>
+<text x="410.0" y="473" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">search_vault() · ask_vault() ·</text>
+<text x="410.0" y="490" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">_trace() — exposes the RAG as a</text>
+<text x="410.0" y="507" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">tool.</text>
+<rect x="545" y="400" width="220" height="132" rx="4" fill="#438dd5" stroke="#2e6295" stroke-width="1.5"/>
+<text x="655.0" y="430" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">api.py</text>
+<text x="655.0" y="452" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[Component: FastAPI]</text>
+<text x="655.0" y="473" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">POST /ask → {answer, sources}.</text>
+<rect x="830" y="400" width="220" height="132" rx="4" fill="#85bbf0" stroke="#5d99c6" stroke-width="1.5"/>
+<text x="940.0" y="430" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#0b2e4f">eval.py</text>
+<text x="940.0" y="452" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".8">[Component]</text>
+<text x="940.0" y="473" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">eval_retrieval() recall@k and MRR</text>
+<text x="940.0" y="490" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">· eval_judge() groundedness.</text>
+<rect x="1070" y="400" width="220" height="132" rx="4" fill="#85bbf0" stroke="#5d99c6" stroke-width="1.5"/>
+<text x="1180.0" y="430" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#0b2e4f">metrics.py</text>
+<text x="1180.0" y="452" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".8">[Component]</text>
+<text x="1180.0" y="473" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">pctl() — p50/p95, tokens and cost</text>
+<text x="1180.0" y="490" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">from the traces.</text>
+<rect x="405" y="590" width="250" height="132" rx="4" fill="#438dd5" stroke="#2e6295" stroke-width="1.5"/>
+<text x="530.0" y="620" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">generate.py</text>
+<text x="530.0" y="642" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[Component]</text>
+<text x="530.0" y="663" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">ask() · build_context() ·</text>
+<text x="530.0" y="680" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">_gen_claude() — grounds the answer in</text>
+<text x="530.0" y="697" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">the chunks.</text>
+<rect x="405" y="760" width="250" height="132" rx="4" fill="#438dd5" stroke="#2e6295" stroke-width="1.5"/>
+<text x="530.0" y="790" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">search.py</text>
+<text x="530.0" y="812" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[Component]</text>
+<text x="530.0" y="833" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">search(query, k) — ORDER BY embedding</text>
+<text x="530.0" y="850" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">&lt;=&gt; q LIMIT k.</text>
+<rect x="290" y="930" width="220" height="132" rx="4" fill="#85bbf0" stroke="#5d99c6" stroke-width="1.5"/>
+<text x="400.0" y="960" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#0b2e4f">embed.py</text>
+<text x="400.0" y="982" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".8">[Component: fastembed/ONNX]</text>
+<text x="400.0" y="1003" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">embed_passage() · embed_query() —</text>
+<text x="400.0" y="1020" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">multilingual MiniLM, 384 dims.</text>
+<rect x="590" y="930" width="220" height="132" rx="4" fill="#85bbf0" stroke="#5d99c6" stroke-width="1.5"/>
+<text x="700.0" y="960" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#0b2e4f">db.py</text>
+<text x="700.0" y="982" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".8">[Component: psycopg]</text>
+<text x="700.0" y="1003" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">connect() · ensure_schema() —</text>
+<text x="700.0" y="1020" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">register_vector, DDL and HNSW</text>
+<text x="700.0" y="1037" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#0b2e4f" opacity=".92">index.</text>
+<rect x="55" y="1160" width="220" height="108" rx="4" fill="#999999" stroke="#6b6b6b" stroke-width="1.5"/>
+<text x="165.0" y="1190" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">Notes folder</text>
+<text x="165.0" y="1212" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[External system: .md files]</text>
+<text x="165.0" y="1233" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">Any folder of markdown notes.</text>
+<rect x="590" y="1160" width="220" height="108" rx="4" fill="#b3b3b3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="700.0" y="1190" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#20242a">PostgreSQL</text>
+<text x="700.0" y="1212" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#20242a" opacity=".8">[Container: Docker + pgvector]</text>
+<text x="700.0" y="1233" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#20242a" opacity=".92">chunks table · vector(384) ·</text>
+<text x="700.0" y="1250" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#20242a" opacity=".92">HNSW.</text>
+<rect x="830" y="1160" width="220" height="108" rx="4" fill="#b3b3b3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="940.0" y="1190" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#20242a">golden.jsonl</text>
+<text x="940.0" y="1212" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#20242a" opacity=".8">[Storage: file]</text>
+<text x="940.0" y="1233" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#20242a" opacity=".92">Labeled questions.</text>
+<rect x="1070" y="1160" width="220" height="108" rx="4" fill="#b3b3b3" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="1180.0" y="1190" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#20242a">logs/traces.jsonl</text>
+<text x="1180.0" y="1212" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#20242a" opacity=".8">[Storage: append-only]</text>
+<text x="1180.0" y="1233" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#20242a" opacity=".92">One JSON line per call.</text>
+<rect x="1350" y="590" width="220" height="132" rx="4" fill="#999999" stroke="#6b6b6b" stroke-width="1.5"/>
+<text x="1460.0" y="620" text-anchor="middle" font-family="Ubuntu Sans Mono, monospace" font-size="19" font-weight="700" fill="#ffffff">API Anthropic</text>
+<text x="1460.0" y="642" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".8">[External system: paid]</text>
+<text x="1460.0" y="663" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">claude-haiku-4-5 — the only step</text>
+<text x="1460.0" y="680" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13.5" fill="#ffffff" opacity=".92">with a per-token cost.</text>
+<text x="400" y="1200" font-family="Ubuntu Sans, sans-serif" font-size="14" fill="#5d7186" text-anchor="middle" font-style="italic">embed.py has no external dependency:</text>
+<text x="400" y="1219" font-family="Ubuntu Sans, sans-serif" font-size="14" fill="#5d7186" text-anchor="middle" font-style="italic">the model runs inside the process.</text>
+<path d="M 290 254 L 345 254" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="317" y="246" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">asks</text>
+<path d="M 172 308 L 172 400" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="182" y="338" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">runs ingestion</text>
+<text x="182" y="354" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">[CLI]</text>
+<path d="M 258 308 L 258 336 L 655 336 L 655 400" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="690" y="330" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">POST /ask [HTTP]</text>
+<path d="M 495 308 L 495 400" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="506" y="372" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">calls the tool</text>
+<text x="506" y="388" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">[stdio · JSON-RPC]</text>
+<path d="M 460 532 L 460 590" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="470" y="566" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">full RAG</text>
+<path d="M 600 532 L 600 590" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="610" y="566" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">delegates</text>
+<path d="M 350 532 L 350 741 L 430 741 L 430 760" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="340" y="690" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">pure retrieval · no LLM cost</text>
+<text x="340" y="706" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">(never reaches the LLM)</text>
+<path d="M 530 722 L 530 760" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="540" y="746" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">top-k</text>
+<path d="M 470 892 L 470 915 L 400 915 L 400 930" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="392" y="926" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">embed_query()</text>
+<path d="M 590 892 L 590 920 L 700 920 L 700 930" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="712" y="916" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">1 query, no join</text>
+<path d="M 655 640 L 1350 640" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1000" y="632" text-anchor="middle" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">prompt + chunks [HTTPS]</text>
+<path d="M 165 532 L 165 990 L 290 990" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="176" y="982" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">embed_passage()</text>
+<path d="M 215 532 L 215 900 L 640 900 L 640 930" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="632" y="893" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">INSERT</text>
+<path d="M 110 532 L 110 1160" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="121" y="1120" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">reads utf-8</text>
+<path d="M 700 1062 L 700 1160" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="712" y="1105" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">&lt;=&gt; cosine</text>
+<text x="712" y="1121" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">[SQL/TCP]</text>
+<path d="M 830 466 L 770 466 L 770 672 L 655 672" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="760" y="600" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">--judge</text>
+<path d="M 880 532 L 880 826 L 655 826" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="892" y="760" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">recall@k · MRR</text>
+<path d="M 950 532 L 950 1160" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="962" y="1016" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">reads the golden set</text>
+<path d="M 1180 532 L 1180 1160" fill="none" stroke="#67788c" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1192" y="1120" text-anchor="start" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">reads the traces</text>
+<path d="M 310 532 L 310 566 L 1120 566 L 1120 1160" fill="none" stroke="#67788c" stroke-width="1.8" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+<text x="1132" y="884" text-anchor="end" font-family="Ubuntu Sans, sans-serif" font-size="13" fill="#41556a" paint-order="stroke" stroke="#f7f9fb" stroke-width="5" stroke-linejoin="round">writes 1 line per call [append]</text>
+<line x1="40" y1="1274" x2="1560" y2="1274" stroke="#d5dde5" stroke-width="1.5"/>
+<rect x="44" y="1300" width="26" height="18" rx="3" fill="#08427b" stroke="#052e56" stroke-width="1.4"/>
+<text x="78" y="1314" font-family="Ubuntu Sans, sans-serif" font-size="14.5" fill="#41556a">Person</text>
+<rect x="131.8" y="1300" width="26" height="18" rx="3" fill="#85bbf0" stroke="#5d99c6" stroke-width="1.4"/>
+<text x="165.8" y="1314" font-family="Ubuntu Sans, sans-serif" font-size="14.5" fill="#41556a">Component (.py module)</text>
+<rect x="352.40000000000003" y="1300" width="26" height="18" rx="3" fill="#438dd5" stroke="#2e6295" stroke-width="1.4"/>
+<text x="386.40000000000003" y="1314" font-family="Ubuntu Sans, sans-serif" font-size="14.5" fill="#41556a">Hot query path</text>
+<rect x="506.6" y="1300" width="26" height="18" rx="3" fill="#999999" stroke="#6b6b6b" stroke-width="1.4"/>
+<text x="540.6" y="1314" font-family="Ubuntu Sans, sans-serif" font-size="14.5" fill="#41556a">External system</text>
+<rect x="669.1" y="1300" width="26" height="18" rx="3" fill="#b3b3b3" stroke="#8a8a8a" stroke-width="1.4"/>
+<text x="703.1" y="1314" font-family="Ubuntu Sans, sans-serif" font-size="14.5" fill="#41556a">Storage</text>
+<line x1="771.2" y1="1309" x2="805.2" y2="1309" stroke="#67788c" stroke-width="1.8" stroke-dasharray="7 6"/>
+<text x="813.2" y="1314" font-family="Ubuntu Sans, sans-serif" font-size="14.5" fill="#41556a">Instrumentation (outside the answer path)</text>
+<text x="1560" y="1354" text-anchor="end" font-family="Ubuntu Sans Mono, monospace" font-size="13" fill="#7a8ca0">rag-pgvector-mcp</text>
+</svg>

@@ -1,0 +1,9 @@
+fastembed        # local in-process embeddings
+psycopg[binary]  # postgres driver
+pgvector
+python-dotenv
+ollama           # local generation (optional)
+anthropic        # generation via Claude (optional)
+fastapi          # /ask endpoint
+uvicorn          # ASGI server
+mcp              # MCP server (search_vault / ask_vault)

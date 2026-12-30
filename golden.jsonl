@@ -1,0 +1,7 @@
+{"q": "How do we avoid charging a customer twice when a request is retried?", "expected_sources": ["payments/idempotency.md"], "note": "core"}
+{"q": "How long do idempotency keys live?", "expected_sources": ["payments/idempotency.md"], "note": "detail"}
+{"q": "How many times do we retry a gateway timeout and with what backoff?", "expected_sources": ["payments/retry-policy.md"], "note": "core"}
+{"q": "What should I check first when Kafka consumer lag grows?", "expected_sources": ["infra/kafka-consumer-lag.md"], "note": "core"}
+{"q": "What do we do after a production deploy?", "expected_sources": ["infra/deploy-checklist.md"], "note": "core"}
+{"q": "Why was the pgvector index slower than a sequential scan?", "expected_sources": ["ai/pgvector-indexing.md"], "note": "core"}
+{"q": "How do we measure whether retrieval is good?", "expected_sources": ["ai/rag-evaluation.md"], "note": "core"}
